@@ -12,7 +12,6 @@ export function App() {
       <HeroSection />
       <CarouselSection />
       <BenefitsSection />
-      <PricingSection />
       <BoxContentsSection />
       <OrderFormSection />
       <FooterSection />
